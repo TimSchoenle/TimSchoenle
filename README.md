@@ -64,4 +64,4 @@
 
 ## Weekly Stats
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="Weekly coding stats, 30 November – 7 December 2026: 51 hrs 56 mins of code, 69 hrs 21 mins tracked. Python 17 hrs 35 mins (33.9%), Bash 12 hrs 34 mins (24.2%), Java 10 hrs 2 mins (19.3%), Rust 8 hrs 58 mins (17.3%), TypeScript 1 hr 19 mins (2.5%)" src="assets/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="Weekly coding stats, 1 December – 8 December 2026: 46 hrs 58 mins of code, 65 hrs 5 mins tracked. Java 12 hrs 56 mins (27.6%), Python 12 hrs 55 mins (27.5%), Rust 9 hrs 32 mins (20.3%), Bash 8 hrs 52 mins (18.9%), TypeScript 1 hr 19 mins (2.8%)" src="assets/stats-light.svg" width="100%"></picture>
