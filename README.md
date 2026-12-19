@@ -64,4 +64,4 @@
 
 ## Weekly Stats
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="Weekly coding stats, 9 December – 16 December 2026: 63 hrs 28 mins of code, 79 hrs 59 mins tracked. Java 26 hrs 38 mins (42.0%), Bash 19 hrs 24 mins (30.6%), Python 15 hrs 46 mins (24.8%), TSV 35 mins (0.9%), PowerShell 22 mins (0.6%)" src="assets/stats-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="Weekly coding stats, 10 December – 17 December 2026: 64 hrs 13 mins of code, 80 hrs 56 mins tracked. Java 28 hrs 18 mins (44.1%), Bash 18 hrs 59 mins (29.6%), Python 15 hrs 1 min (23.4%), TSV 39 mins (1.0%), Kotlin 27 mins (0.7%)" src="assets/stats-light.svg" width="100%"></picture>
